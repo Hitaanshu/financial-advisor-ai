@@ -173,11 +173,7 @@ def add_expense_api(current_user): # The function now receives 'current_user'
         }
     }), 201
 
-# Add this new function inside your app.py
 
-# Add this new function to your app.py
-
-# Replace the existing get_dashboard_data function in app.py with this one
 
 @app.route('/dashboard', methods=['GET'])
 @token_required
